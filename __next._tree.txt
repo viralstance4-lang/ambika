@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/245c4wy5dnswr.css","style"]
+:HL["/_next/static/media/964e77e169d0421f-s.p.2kq9x7m5memd4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/img/logo-mark.webp","image"]
+:HL["/img/scene-hero.webp","image",{"imageSrcSet":"/img/scene-hero-s.webp 800w, /img/scene-hero.webp 1280w","imageSizes":"(max-aspect-ratio: 17/20) 104vw, 62vw","fetchPriority":"high"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"E8nolzTO9gzRGqz8xeYBB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

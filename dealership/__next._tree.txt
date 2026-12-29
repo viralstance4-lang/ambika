@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/245c4wy5dnswr.css","style"]
+:HL["/_next/static/media/964e77e169d0421f-s.p.2kq9x7m5memd4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/img/logo-mark.webp","image"]
+:HL["/img/colour-gs-8000-green.webp","image"]
+:HL["/img/colour-gs-8000-sky.webp","image"]
+:HL["/img/colour-gs-8000-red.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"dealership","h":96,"c":"$Q2"}]]
+0:{"b":"E8nolzTO9gzRGqz8xeYBB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
